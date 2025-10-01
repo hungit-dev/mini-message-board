@@ -1,0 +1,36 @@
+<html>
+
+<head>
+    <title>
+        <%=title %>
+    </title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>
+            <%=title%>
+        </h1>
+        <nav>
+            <ul>
+                <li> <a href="/">Go back to the message board</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <form method="POST" action="/new">
+            <div>
+                <label for="author-name">Your Name:</label>
+                <input type="text" id="author-name" name="author-name">
+            </div>
+            <div>
+                <label for="message-text">Message Text:</label>
+                <textarea name="message-text" id="message-text"></textarea>
+            </div>
+            <button type="submit">Submit Message</button>
+        </form>
+    </main>
+</body>
+
+</html>
