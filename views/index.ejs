@@ -20,7 +20,7 @@
     </header>
     <main>
         <div class="messages-container">
-            <%messages.map((message)=> { %>
+            <%messages.map((message,index)=> { %>
                 <div class="message">
                     <p>**<%=message.text%>**
                     </p>
@@ -28,6 +28,7 @@
                     </p>
                     <p id="date">Added on: <%=message.added%>
                     </p>
+                    <a href="/messages/<%=index%>">**Open Details**</a>
                 </div>
                 <% }) %>
         </div>
