@@ -21,5 +21,12 @@ indexRouter.get("/",(req, res) => {
 indexRouter.get("/new",(req,res)=>{
     res.render("form",{title: "New Message"})
 })
+indexRouter.get("/success-page",(req,res)=>{
+    res.render("success-page")
+})
+indexRouter.post('/new', (req, res) => {
+ messages.push({ text: req.body["message-text"], user: req.body["author-name"], added: new Date() });
+ res.redirect("/success-page")
+});
 
 module.exports = indexRouter;
